@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hilu & Hipsu · Pieni rantaparatiisi</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="paint-2d.js"></script>
+<script defer src="world-2d.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <a class="brand" href="./index.html"><span class="brand-mark">✿</span><span><strong>Hilu &amp; Hipsu</strong><small>PIENI RANTAPARATIISI</small></span></a>
+  <div class="top-tools"><button id="sound" class="icon-button" aria-label="Laita äänet päälle" title="Laita äänet päälle">♬</button><button id="help" class="icon-button" aria-label="Peliohjeet" title="Peliohjeet">?</button></div>
+</header>
+<main>
+  <section class="intro"><div><div class="eyebrow"><span>✦</span> ELÄMÄÄ MEREN RANNALLA</div><h1>Tervetuloa Simpukkalahteen<span>.</span></h1><p>Kiireettömiä aamuja, hiekkaisia tassuja ja ripaus rannan taikaa.</p></div><div class="date"><span id="sun-icon">☀</span><div><strong id="period">Aamu</strong><small id="date">Päivä 1 · 08.00</small></div></div></section>
+  <div class="layout">
+    <section class="play" aria-label="Sivuttain vierivä 2D-peli">
+      <div id="viewport" tabindex="0" aria-label="Pelimaailma. Liiku klikkaamalla maata tai nuolinäppäimillä.">
+        <div id="scene"></div><div id="markers"></div><div id="fade"></div>
+        <div class="world-top"><div class="location"><span>◈</span> <b id="location">Simpukkalahti</b></div><div class="camera"><button id="side-view" aria-label="Näytä koko lahti" aria-pressed="false" title="Näytä koko lahti">↔</button><button id="zoom" aria-label="Lähennä" title="Lähennä">⌕</button></div></div>
+        <div id="event" hidden></div><div id="toast" role="status" hidden></div>
+        <div class="world-bottom"><span id="status"><i></i> Simpukkalahdella</span><button id="home">⌂ &nbsp; Mene mökkiin</button></div>
+      </div>
+      <div class="guide"><span>⌖ &nbsp; Klikkaa tai napauta</span><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> &nbsp; Liiku</span><span><kbd>Vaihto</kbd> &nbsp; Juokse</span><button id="fullscreen" class="text-button">⛶ &nbsp; Koko näyttö</button></div>
+    </section>
+    <aside class="sidebar">
+      <section class="card cats"><div class="section-title"><span>♡</span><h2>Kissasi</h2></div><div id="cats"></div></section>
+      <section class="card journal"><div class="section-title"><span>✧</span><h2>Saaripäiväkirja</h2></div>
+        <div class="tabs" aria-label="Päiväkirjan osiot"><button data-panel="explore" class="selected">Tutki</button><button data-panel="bag">Reppu</button><button data-panel="style">Asusteet</button></div>
+        <div id="panel"></div>
+      </section>
+    </aside>
+  </div>
+  <footer><span>✿ &nbsp; SIMPUKKALAHTI</span><span>Hyvä kasvaa hiljalleen.</span></footer>
+</main>
+<dialog id="dialog"><form method="dialog"><button class="close icon-button" aria-label="Sulje">×</button></form><div id="dialog-content"></div></dialog>
+<video id="radio-audio" preload="none" playsinline hidden></video>
+<audio id="cat-voice" preload="none"></audio>
+</body>
+</html>
+
+
+

@@ -1,0 +1,26 @@
+# Erilliset paikalliset tyylin ja ulkonäön referenssit
+/1000088731.jpg
+/1000088732.jpg
+/1000088733.jpg
+/1000088734.jpg
+/1000088735.jpg
+/4f8665cebffd2aa74d3dcd7fb050fd98.jpg
+/5073ee3cccc837458dc17ebbf36b4779.png
+/kissojen ulkonäkö referenssi tyyliin.jpeg
+/m0fr137owmjd1.jpg
+/maisema.png
+/unnamed.jpg
+
+# Aiempi, käytöstä poistunut 3D-prototyyppi
+/cat-model.js
+/environment.js
+/scenery.js
+/world.js
+/three.min.js
+
+# Paikalliset järjestelmä- ja väliaikaistiedostot
+.DS_Store
+Thumbs.db
+*.tmp
+.env
+.env.*
