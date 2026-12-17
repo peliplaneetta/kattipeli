@@ -1,10 +1,12 @@
 # Hilu & Hipsu – Pieni rantaparatiisi
 
+**[Pelaa Hilua ja Hipsua selaimessa](https://peliplaneetta.github.io/kattipeli/)**
+
 Suomenkielinen 2D-elämäsimulaatio, jossa Hilu ja Hipsu seikkailevat Simpukkalahden rannalla ja mökissä.
 
 ## Pelaaminen
 
-Avaa `index.html` nykyaikaisella selaimella (esim. Chrome, Edge tai Firefox). Peli käyttää HTML:ää, CSS:ää ja Canvas 2D:tä, joten erillisiä kirjastoja tai asennusta ei tarvita.
+Avaa peli yllä olevasta linkistä tai käynnistä ladattu peli avaamalla `index.html` selaimessa. Peliä ei tarvitse asentaa.
 
 - Valitse Hilu tai Hipsu.
 - Liiku klikkaamalla tai napauttamalla maata, tai näppäimistön WASD- ja nuolinäppäimillä.
